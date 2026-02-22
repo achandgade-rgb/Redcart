@@ -1,0 +1,43 @@
+ <h1>Watches</h1>
+
+    <div class="products">
+
+        <div class="product-card">
+            <a href="watches.html" class="Watches">
+            <img src="https://i.pinimg.com/736x/c5/84/a8/c584a842992e0a1d4fd22de642d1cb87.jpg" width="350px" height="350px">
+            <h3>Casio Old Money Watch</h3>
+            <p>$150</p>
+        </div>
+        </a>
+
+        <div class="product-card">
+            <a href="watches.html" class="Watches">
+            <img src="https://i.pinimg.com/1200x/d7/0a/64/d70a645d6b09b7ecbf9f3700d8a660bf.jpg" width="350px" height="350px">
+            <h3>Pastel Pink Smart Watch</h3>
+            <p>$180</p>
+        </div>
+        </a>
+
+        <div class="product-card">
+            <a href="watches.html" class="Watches">
+            <img src="https://i.pinimg.com/1200x/52/c0/06/52c00654987458ae4628c3abad5ec862.jpg" width="350px" height="350px">
+            <h3>The Horse Classic White Watch</h3>
+            <p>$120</p>
+        </div>
+        </a>
+        <div class="product-card">
+            <a href="watches.html" class="Watches">
+                <img src="https://i.pinimg.com/736x/98/6b/03/986b03de7175bbe15a64da267dd02afc.jpg" width="350px" height="350px">
+                <h3>White Enamel Twisted Cuff Round Face Watch</h3>
+                <p>$67</p>
+        </div>
+        </a>
+        <div class="product-card">
+            <a href="watches.html" class="Watches">
+                <img src="https://i.pinimg.com/736x/8b/cf/13/8bcf13d309e1efad32a740ad340cbb6e.jpg" width="350px" height="350px">
+                <h3>Vintage Gold Watche</h3>
+                <p>$87</p>
+        </div>
+        </a>
+
+    </div>
